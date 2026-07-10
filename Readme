@@ -1,0 +1,85 @@
+# Week One Backend
+
+A minimal backend server built using **Node.js** and **Express.js**.
+
+## Features
+
+- GET `/` returns a welcome message in JSON format.
+- GET `/health` returns the server health status in JSON format.
+
+## Technologies Used
+
+- Node.js
+- Express.js
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Dhairya012-P/WeekOne-.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd WeekOne-
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the server:
+
+```bash
+node server.js
+```
+
+The server runs on:
+
+```
+http://localhost:3000
+```
+
+## API Endpoints
+
+### GET /
+
+Response
+
+```json
+{
+  "message": "Hello from my first backend!"
+}
+```
+
+### GET /health
+
+Response
+
+```json
+{
+  "status": "ok"
+}
+```
+
+## Testing
+
+Test using a browser:
+
+- http://localhost:3000
+- http://localhost:3000/health
+
+Or using curl:
+
+```bash
+curl http://localhost:3000
+curl http://localhost:3000/health
+```
+
+## Author
+
+Dhairya Poojara
